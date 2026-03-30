@@ -1,3 +1,5 @@
+![Typing SVG](https://readme-typing-svg.herokuapp.com?color=FBBF24&size=28&center=true&vCenter=true&width=800&lines=Somnath+Computer+Institute;Empowering+Students+with+IT+Skills;Learn+Today,+Lead+Tomorrow)
+
 # 👨‍💻 Somnath Computer Institute
 
 Welcome to the official GitHub profile of Somnath Computer Institute, Keshod.
@@ -36,3 +38,6 @@ To provide quality IT education and make students industry-ready with practical 
 
 ## 📞 Contact
 For admission and inquiries, visit our institute or contact us directly.
+
+## ⭐ Follow Us
+Stay connected for updates and student projects.

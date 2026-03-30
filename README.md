@@ -1,16 +1,38 @@
-## Hi there 👋
+# 👨‍💻 Somnath Computer Institute
 
-<!--
-**SomnathComputer/SomnathComputer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to the official GitHub profile of Somnath Computer Institute, Keshod.
 
-Here are some ideas to get you started:
+## 🎓 About Us
+We provide professional IT training and practical knowledge to students, helping them build real-world projects and career-ready skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What We Offer
+- BCA & Career-Oriented Courses  
+- Android App Development  
+- Web Development  
+- Tally & Accounting  
+- Artificial Intelligence (AI)  
+
+## 📱 Student Projects
+Our students develop real applications and publish them on Google Play Store as part of practical training.
+
+## 🌐 Live Website
+https://somnathcomputer.github.io/somnath-computer-portfolio/
+
+## 📍 Location
+Somnath Computer Institute  
+Amrut Nagar Main Road  
+Near Water Tank, Keshod  
+
+🔗 View on Google Maps:  
+https://maps.app.goo.gl/4TG7t3eu8K61Uiq66
+
+## 🏆 Achievements
+- 500+ Students Trained  
+- 1500+ Projects Completed  
+- Multiple Apps Published on Play Store  
+
+## 🎯 Our Mission
+To provide quality IT education and make students industry-ready with practical skills.
+
+## 📞 Contact
+For admission and inquiries, visit our institute or contact us directly.
